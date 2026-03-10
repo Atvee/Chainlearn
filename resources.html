@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resources — ChainLearn</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>ChainLearn</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            style="color:var(--accent-cyan)"><i class="bi bi-grid-3x3-gap-fill fs-4"></i></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="roadmaps.html">Roadmaps</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn-primary-glow" href="roadmaps.html" style="font-size:0.85rem;padding:0.55rem 1.4rem;">View Roadmaps</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb" style="--bs-breadcrumb-divider:'›';font-size:0.82rem">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--text-muted);text-decoration:none">Home</a></li>
+        <li class="breadcrumb-item active" style="color:var(--accent-cyan)">Resources</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <p class="section-eyebrow">Free Learning Resources</p>
+        <h1 class="hero-title" style="font-size:clamp(2rem,4vw,3rem)">The Complete <span class="highlight">Blockchain</span><br/>Resource Library</h1>
+        <p class="hero-subtitle" style="font-size:1rem">200+ curated links across courses, documentation, YouTube channels, GitHub repos, security platforms, and more. All free.</p>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block text-center">
+        <img src="images/resources-grid.svg" alt="Resources" class="img-fluid" style="max-width:440px;border-radius:8px;border:1px solid var(--border-color)"/>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div style="padding:4rem 0">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- MAIN CONTENT AREA -->
+      <div class="col-lg-8">
+
+        <!-- Tab Filter -->
+        <ul class="nav nav-pills-custom nav-pills mb-4">
+          <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#courses">📚 Courses</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#youtube">📺 YouTube</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#docs">📄 Documentation</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#security">🔐 Security</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#github">💻 GitHub</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#articles">📰 Articles</button></li>
+        </ul>
+
+        <div class="tab-content">
+
+          <!-- COURSES -->
+          <div class="tab-pane fade show active" id="courses">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">Free <span>Courses</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">The best free structured blockchain courses on the internet.</p>
+            <a href="https://updraft.cyfrin.io" target="_blank" class="resource-link">
+              <span class="res-icon">⭐</span>
+              <span class="res-info">
+                <span class="res-name">Cyfrin Updraft</span>
+                <span class="res-desc">Complete Solidity, Foundry, DeFi, and security auditing. By Patrick Collins. The #1 free blockchain course platform.</span>
+              </span>
+              <span class="res-tag">FREE</span>
+            </a>
+            <a href="https://university.alchemy.com" target="_blank" class="resource-link">
+              <span class="res-icon">🎓</span>
+              <span class="res-info">
+                <span class="res-name">Alchemy University</span>
+                <span class="res-desc">Ethereum Developer Bootcamp, JavaScript for Web3, Solidity — free, hands-on, project-based.</span>
+              </span>
+              <span class="res-tag">FREE</span>
+            </a>
+            <a href="https://cryptozombies.io" target="_blank" class="resource-link">
+              <span class="res-icon">🧟</span>
+              <span class="res-info">
+                <span class="res-name">CryptoZombies</span>
+                <span class="res-desc">Gamified Solidity learning. Build a zombie army while learning ERC721, DeFi, and more. Beginner friendly.</span>
+              </span>
+              <span class="res-tag">INTERACTIVE</span>
+            </a>
+            <a href="https://learnweb3.io" target="_blank" class="resource-link">
+              <span class="res-icon">🌐</span>
+              <span class="res-info">
+                <span class="res-name">LearnWeb3.io</span>
+                <span class="res-desc">Structured freshman to senior track covering Solidity, Layer 2, DeFi, DAOs, and more. Community-driven.</span>
+              </span>
+              <span class="res-tag">FREE</span>
+            </a>
+            <a href="https://speedrunethereum.com" target="_blank" class="resource-link">
+              <span class="res-icon">🏎️</span>
+              <span class="res-info">
+                <span class="res-name">SpeedRun Ethereum</span>
+                <span class="res-desc">Challenge-based learning using Scaffold-ETH. Build 6 dApps in structured challenges. By Austin Griffith.</span>
+              </span>
+              <span class="res-tag">CHALLENGES</span>
+            </a>
+            <a href="https://www.buildspace.so" target="_blank" class="resource-link">
+              <span class="res-icon">🚀</span>
+              <span class="res-info">
+                <span class="res-name">Buildspace (Nights & Weekends)</span>
+                <span class="res-desc">Build real projects over weekends with community cohorts. Ship NFTs, DeFi, and more.</span>
+              </span>
+              <span class="res-tag">PROJECT-BASED</span>
+            </a>
+            <a href="https://www.web3university.dev" target="_blank" class="resource-link">
+              <span class="res-icon">📖</span>
+              <span class="res-info">
+                <span class="res-name">Web3 University</span>
+                <span class="res-desc">Free tutorials by Alchemy team covering NFTs, smart contracts, tokens, and web3.js/ethers.js.</span>
+              </span>
+              <span class="res-tag">TUTORIALS</span>
+            </a>
+          </div>
+
+          <!-- YOUTUBE -->
+          <div class="tab-pane fade" id="youtube">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">YouTube <span>Channels</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">The best blockchain educators creating free video content.</p>
+            <a href="https://www.youtube.com/@PatrickAlphaC" target="_blank" class="resource-link">
+              <span class="res-icon">📺</span>
+              <span class="res-info">
+                <span class="res-name">Patrick Collins</span>
+                <span class="res-desc">The gold standard. Free 32-hour bootcamp, DeFi deep dives, security auditing, Foundry tutorials.</span>
+              </span>
+              <span class="res-tag">ESSENTIAL</span>
+            </a>
+            <a href="https://www.youtube.com/@finematics" target="_blank" class="resource-link">
+              <span class="res-icon">💹</span>
+              <span class="res-info">
+                <span class="res-name">Finematics</span>
+                <span class="res-desc">Beautifully animated DeFi explanations. Understand Uniswap, Aave, Curve, Layer 2 and more visually.</span>
+              </span>
+              <span class="res-tag">DEFI</span>
+            </a>
+            <a href="https://www.youtube.com/@DappUniversity" target="_blank" class="resource-link">
+              <span class="res-icon">🏛️</span>
+              <span class="res-info">
+                <span class="res-name">Dapp University</span>
+                <span class="res-desc">Full-stack blockchain development tutorials, smart contract walkthroughs, and dApp projects.</span>
+              </span>
+              <span class="res-tag">FULL-STACK</span>
+            </a>
+            <a href="https://www.youtube.com/@smartcontractprogrammer" target="_blank" class="resource-link">
+              <span class="res-icon">📜</span>
+              <span class="res-info">
+                <span class="res-name">Smart Contract Programmer</span>
+                <span class="res-desc">In-depth Solidity tutorials, security patterns, EVM deep dives, and DeFi protocol analysis.</span>
+              </span>
+              <span class="res-tag">ADVANCED</span>
+            </a>
+            <a href="https://www.youtube.com/@WhiteboardCrypto" target="_blank" class="resource-link">
+              <span class="res-icon">🖊️</span>
+              <span class="res-info">
+                <span class="res-name">Whiteboard Crypto</span>
+                <span class="res-desc">Accessible visual explanations of blockchain concepts, DeFi protocols, and crypto fundamentals.</span>
+              </span>
+              <span class="res-tag">CONCEPTS</span>
+            </a>
+            <a href="https://www.youtube.com/@EatTheBlocks" target="_blank" class="resource-link">
+              <span class="res-icon">🔧</span>
+              <span class="res-info">
+                <span class="res-name">EatTheBlocks</span>
+                <span class="res-desc">Solidity smart contract development, Hardhat, Truffle, and practical project tutorials.</span>
+              </span>
+              <span class="res-tag">DEVELOPMENT</span>
+            </a>
+          </div>
+
+          <!-- DOCUMENTATION -->
+          <div class="tab-pane fade" id="docs">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">Official <span>Documentation</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">Always read the docs. Primary sources for every major protocol and tool.</p>
+            <a href="https://ethereum.org/en/learn/" target="_blank" class="resource-link">
+              <span class="res-icon">💎</span>
+              <span class="res-info"><span class="res-name">Ethereum.org Learn</span><span class="res-desc">Official Ethereum education portal. From beginner to advanced EVM concepts.</span></span>
+              <span class="res-tag">OFFICIAL</span>
+            </a>
+            <a href="https://docs.soliditylang.org" target="_blank" class="resource-link">
+              <span class="res-icon">📝</span>
+              <span class="res-info"><span class="res-name">Solidity Documentation</span><span class="res-desc">Official Solidity language docs. Syntax, patterns, ABI encoding, and security considerations.</span></span>
+              <span class="res-tag">OFFICIAL</span>
+            </a>
+            <a href="https://docs.openzeppelin.com/contracts" target="_blank" class="resource-link">
+              <span class="res-icon">🛡️</span>
+              <span class="res-info"><span class="res-name">OpenZeppelin Contracts</span><span class="res-desc">Industry-standard secure smart contract library. ERC20, ERC721, AccessControl, and more.</span></span>
+              <span class="res-tag">LIBRARY</span>
+            </a>
+            <a href="https://book.getfoundry.sh" target="_blank" class="resource-link">
+              <span class="res-icon">🔨</span>
+              <span class="res-info"><span class="res-name">Foundry Book</span><span class="res-desc">Complete guide to Foundry — the fastest Solidity testing framework. Forge, Cast, Anvil, Chisel.</span></span>
+              <span class="res-tag">TOOLING</span>
+            </a>
+            <a href="https://hardhat.org/docs" target="_blank" class="resource-link">
+              <span class="res-icon">⛏️</span>
+              <span class="res-info"><span class="res-name">Hardhat Documentation</span><span class="res-desc">Node.js development environment for Ethereum. Testing, compiling, deploying smart contracts.</span></span>
+              <span class="res-tag">TOOLING</span>
+            </a>
+            <a href="https://docs.ethers.org/v6/" target="_blank" class="resource-link">
+              <span class="res-icon">⚡</span>
+              <span class="res-info"><span class="res-name">Ethers.js v6 Docs</span><span class="res-desc">The most popular Ethereum JavaScript library for interacting with the blockchain from the frontend.</span></span>
+              <span class="res-tag">LIBRARY</span>
+            </a>
+            <a href="https://docs.chain.link" target="_blank" class="resource-link">
+              <span class="res-icon">🔗</span>
+              <span class="res-info"><span class="res-name">Chainlink Docs</span><span class="res-desc">Oracle network documentation. Price feeds, VRF, Automation, CCIP — essential for DeFi builders.</span></span>
+              <span class="res-tag">ORACLE</span>
+            </a>
+            <a href="https://docs.uniswap.org" target="_blank" class="resource-link">
+              <span class="res-icon">🦄</span>
+              <span class="res-info"><span class="res-name">Uniswap Docs</span><span class="res-desc">AMM protocol docs for V2, V3, and V4. Essential reading for DeFi development and integration.</span></span>
+              <span class="res-tag">DEFI</span>
+            </a>
+          </div>
+
+          <!-- SECURITY -->
+          <div class="tab-pane fade" id="security">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">Smart Contract <span>Security</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">Platforms and resources for learning and practicing smart contract security.</p>
+            <a href="https://ethernaut.openzeppelin.com" target="_blank" class="resource-link">
+              <span class="res-icon">🏴‍☠️</span>
+              <span class="res-info"><span class="res-name">Ethernaut (OpenZeppelin)</span><span class="res-desc">Web3 wargame. 30+ levels of increasingly complex smart contract exploits to solve. Legendary CTF.</span></span>
+              <span class="res-tag">CTF</span>
+            </a>
+            <a href="https://www.damnvulnerabledefi.xyz" target="_blank" class="resource-link">
+              <span class="res-icon">💀</span>
+              <span class="res-info"><span class="res-name">Damn Vulnerable DeFi</span><span class="res-desc">DeFi-specific attack scenarios. Flash loans, price oracle manipulation, governance attacks, and more.</span></span>
+              <span class="res-tag">CTF</span>
+            </a>
+            <a href="https://www.cyfrin.io/audits" target="_blank" class="resource-link">
+              <span class="res-icon">🔍</span>
+              <span class="res-info"><span class="res-name">Cyfrin Audit Reports</span><span class="res-desc">Public audit reports from Cyfrin. Read real vulnerability findings to understand common attack patterns.</span></span>
+              <span class="res-tag">REPORTS</span>
+            </a>
+            <a href="https://code4rena.com" target="_blank" class="resource-link">
+              <span class="res-icon">⚔️</span>
+              <span class="res-info"><span class="res-name">Code4rena</span><span class="res-desc">Competitive audit platform. Earn crypto by finding bugs in real protocols. Great for building portfolio.</span></span>
+              <span class="res-tag">AUDIT</span>
+            </a>
+            <a href="https://audits.sherlock.xyz" target="_blank" class="resource-link">
+              <span class="res-icon">🕵️</span>
+              <span class="res-info"><span class="res-name">Sherlock Audit</span><span class="res-desc">Another top competitive audit platform with a unique insurance model. High-quality protocol targets.</span></span>
+              <span class="res-tag">AUDIT</span>
+            </a>
+            <a href="https://immunefi.com" target="_blank" class="resource-link">
+              <span class="res-icon">🛡️</span>
+              <span class="res-info"><span class="res-name">Immunefi</span><span class="res-desc">The largest Web3 bug bounty platform. Multi-million dollar payouts for critical vulnerabilities.</span></span>
+              <span class="res-tag">BOUNTY</span>
+            </a>
+            <a href="https://solodit.xyz" target="_blank" class="resource-link">
+              <span class="res-icon">📊</span>
+              <span class="res-info"><span class="res-name">Solodit</span><span class="res-desc">Searchable database of smart contract audit findings. Study real vulnerabilities found in audits.</span></span>
+              <span class="res-tag">DATABASE</span>
+            </a>
+          </div>
+
+          <!-- GITHUB -->
+          <div class="tab-pane fade" id="github">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">GitHub <span>Repositories</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">Essential open-source blockchain repositories to study, fork, and contribute to.</p>
+            <a href="https://github.com/OpenZeppelin/openzeppelin-contracts" target="_blank" class="resource-link">
+              <span class="res-icon">🛡️</span>
+              <span class="res-info"><span class="res-name">OpenZeppelin / openzeppelin-contracts</span><span class="res-desc">The standard library for secure smart contract development. ERC20, ERC721, governance, and more.</span></span>
+              <span class="res-tag">LIBRARY</span>
+            </a>
+            <a href="https://github.com/foundry-rs/foundry" target="_blank" class="resource-link">
+              <span class="res-icon">🔨</span>
+              <span class="res-info"><span class="res-name">foundry-rs / foundry</span><span class="res-desc">Blazing fast Solidity development toolkit. Forge testing, Cast CLI, Anvil local node.</span></span>
+              <span class="res-tag">TOOLING</span>
+            </a>
+            <a href="https://github.com/Cyfrin/foundry-full-course-f23" target="_blank" class="resource-link">
+              <span class="res-icon">📚</span>
+              <span class="res-info"><span class="res-name">Cyfrin / foundry-full-course</span><span class="res-desc">All code for Patrick Collins' full Foundry course. Best companion to Cyfrin Updraft.</span></span>
+              <span class="res-tag">COURSE</span>
+            </a>
+            <a href="https://github.com/smartcontractkit/chainlink" target="_blank" class="resource-link">
+              <span class="res-icon">🔗</span>
+              <span class="res-info"><span class="res-name">smartcontractkit / chainlink</span><span class="res-desc">Chainlink node and contracts. Essential for understanding oracle networks and price feeds.</span></span>
+              <span class="res-tag">PROTOCOL</span>
+            </a>
+            <a href="https://github.com/scaffold-eth/scaffold-eth-2" target="_blank" class="resource-link">
+              <span class="res-icon">🏗️</span>
+              <span class="res-info"><span class="res-name">scaffold-eth / scaffold-eth-2</span><span class="res-desc">Quickstart for building full-stack Ethereum dApps. Next.js + Hardhat/Foundry + wagmi.</span></span>
+              <span class="res-tag">STARTER</span>
+            </a>
+            <a href="https://github.com/niclas-attalah/hardhat-starter-kit" target="_blank" class="resource-link">
+              <span class="res-icon">⛏️</span>
+              <span class="res-info"><span class="res-name">Chainlink Hardhat Starter Kit</span><span class="res-desc">Complete Hardhat project template with Chainlink integrations, tests, and deployment scripts.</span></span>
+              <span class="res-tag">TEMPLATE</span>
+            </a>
+          </div>
+
+          <!-- ARTICLES -->
+          <div class="tab-pane fade" id="articles">
+            <h3 class="section-title mb-1" style="font-size:1.3rem">Articles & <span>Publications</span></h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem">Stay sharp with the best blockchain writing, research, and analysis.</p>
+            <a href="https://banklesshq.com" target="_blank" class="resource-link">
+              <span class="res-icon">🏦</span>
+              <span class="res-info"><span class="res-name">Bankless</span><span class="res-desc">Premier Web3 media. In-depth DeFi analysis, Ethereum ecosystem news, and investment research.</span></span>
+              <span class="res-tag">MEDIA</span>
+            </a>
+            <a href="https://mirror.xyz" target="_blank" class="resource-link">
+              <span class="res-icon">🪞</span>
+              <span class="res-info"><span class="res-name">Mirror.xyz</span><span class="res-desc">Decentralized publishing platform. Deep technical articles from top builders and researchers.</span></span>
+              <span class="res-tag">PLATFORM</span>
+            </a>
+            <a href="https://www.paradigm.xyz/blog" target="_blank" class="resource-link">
+              <span class="res-icon">🔬</span>
+              <span class="res-info"><span class="res-name">Paradigm Research</span><span class="res-desc">Cutting-edge crypto research from the investment firm. MEV, ZK proofs, protocol design.</span></span>
+              <span class="res-tag">RESEARCH</span>
+            </a>
+            <a href="https://ethereum.org/en/developers/docs/" target="_blank" class="resource-link">
+              <span class="res-icon">📋</span>
+              <span class="res-info"><span class="res-name">Ethereum Developer Docs</span><span class="res-desc">Comprehensive EVM and Ethereum developer documentation. Best reference for protocol-level knowledge.</span></span>
+              <span class="res-tag">OFFICIAL</span>
+            </a>
+            <a href="https://medium.com/tag/blockchain" target="_blank" class="resource-link">
+              <span class="res-icon">✍️</span>
+              <span class="res-info"><span class="res-name">Medium – Blockchain</span><span class="res-desc">Community-driven articles on smart contract development, DeFi strategies, and technical walkthroughs.</span></span>
+              <span class="res-tag">COMMUNITY</span>
+            </a>
+            <a href="https://newsletter.blockthreat.io" target="_blank" class="resource-link">
+              <span class="res-icon">⚠️</span>
+              <span class="res-info"><span class="res-name">BlockThreat Newsletter</span><span class="res-desc">Weekly blockchain security newsletter. Track hacks, exploits, and security research in the space.</span></span>
+              <span class="res-tag">SECURITY</span>
+            </a>
+          </div>
+
+        </div><!-- /tab-content -->
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+        <div class="sidebar mb-4">
+          <div class="sidebar-title"><i class="bi bi-star-fill me-2" style="color:var(--accent-orange)"></i>Must-Start Resources</div>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:1rem">If you're new to blockchain, begin with these three:</p>
+          <a href="https://cryptozombies.io" target="_blank" class="sidebar-link">① CryptoZombies (absolute beginner)</a>
+          <a href="https://ethereum.org/en/learn/" target="_blank" class="sidebar-link">② Ethereum.org Learn (concepts)</a>
+          <a href="https://updraft.cyfrin.io" target="_blank" class="sidebar-link">③ Cyfrin Updraft (full course)</a>
+        </div>
+
+        <div class="sidebar mb-4">
+          <div class="sidebar-title"><i class="bi bi-tools me-2"></i>Essential Tooling</div>
+          <a href="https://remix.ethereum.org" target="_blank" class="sidebar-link">Remix IDE <span class="badge-new">BROWSER</span></a>
+          <a href="https://hardhat.org" target="_blank" class="sidebar-link">Hardhat</a>
+          <a href="https://getfoundry.sh" target="_blank" class="sidebar-link">Foundry <span class="badge-new">FAST</span></a>
+          <a href="https://metamask.io" target="_blank" class="sidebar-link">MetaMask Wallet</a>
+          <a href="https://tenderly.co" target="_blank" class="sidebar-link">Tenderly (Debugging)</a>
+          <a href="https://etherscan.io" target="_blank" class="sidebar-link">Etherscan (Explorer)</a>
+        </div>
+
+        <div class="sidebar mb-4">
+          <div class="sidebar-title"><i class="bi bi-bar-chart-fill me-2"></i>DeFi Analytics</div>
+          <a href="https://defillama.com" target="_blank" class="sidebar-link">DeFi Llama (TVL)</a>
+          <a href="https://dune.com" target="_blank" class="sidebar-link">Dune Analytics</a>
+          <a href="https://coingecko.com" target="_blank" class="sidebar-link">CoinGecko</a>
+          <a href="https://app.uniswap.org" target="_blank" class="sidebar-link">Uniswap</a>
+          <a href="https://app.aave.com" target="_blank" class="sidebar-link">Aave Protocol</a>
+        </div>
+
+        <div class="card-blockchain text-center">
+          <div style="font-size:2rem;margin-bottom:1rem">🤖</div>
+          <h4 class="card-title">Not sure where to start?</h4>
+          <p class="card-text mb-3">Ask ChainBot! Our AI assistant will guide you to the right resources for your level and goals.</p>
+          <button onclick="document.getElementById('chat-toggle-btn').click()" class="btn-primary-glow" style="font-size:0.85rem;padding:0.6rem 1.4rem;cursor:pointer">
+            Chat with ChainBot
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">⬡ ChainLearn</div>
+        <p class="footer-desc">Your one-stop platform for blockchain education. Free forever.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Pages</div>
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="resources.html" class="footer-link">Resources</a>
+        <a href="roadmaps.html" class="footer-link">Roadmaps</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Top Resources</div>
+        <a href="https://updraft.cyfrin.io" target="_blank" class="footer-link">Cyfrin Updraft</a>
+        <a href="https://university.alchemy.com" target="_blank" class="footer-link">Alchemy University</a>
+        <a href="https://cryptozombies.io" target="_blank" class="footer-link">CryptoZombies</a>
+        <a href="https://ethereum.org/en/learn/" target="_blank" class="footer-link">Ethereum.org</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Community</div>
+        <a href="https://github.com" target="_blank" class="footer-link"><i class="bi bi-github me-2"></i>GitHub</a>
+        <a href="https://youtube.com" target="_blank" class="footer-link"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        <a href="https://discord.com" target="_blank" class="footer-link"><i class="bi bi-discord me-2"></i>Discord</a>
+        <a href="https://twitter.com" target="_blank" class="footer-link"><i class="bi bi-twitter-x me-2"></i>Twitter / X</a>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+      <span>© 2025 ChainLearn. Built for the community, by the community.</span>
+      <span class="mono" style="color:var(--accent-cyan);font-size:0.75rem">// gm & WAGMI 🚀</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CHATBOT -->
+<div id="chatbot-container">
+  <div id="chat-box">
+    <div id="chat-header"><span class="bot-dot"></span>ChainBot — Learning Assistant</div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Ask about resources…"/>
+      <button id="chat-send"><i class="bi bi-send-fill"></i></button>
+    </div>
+  </div>
+  <button id="chat-toggle-btn" title="Chat with ChainBot"><i class="bi bi-robot"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

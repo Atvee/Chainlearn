@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Roadmaps — ChainLearn</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>ChainLearn</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            style="color:var(--accent-cyan)"><i class="bi bi-grid-3x3-gap-fill fs-4"></i></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link active" href="roadmaps.html">Roadmaps</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn-primary-glow" href="resources.html" style="font-size:0.85rem;padding:0.55rem 1.4rem;">Browse Resources</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb" style="--bs-breadcrumb-divider:'›';font-size:0.82rem">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--text-muted);text-decoration:none">Home</a></li>
+        <li class="breadcrumb-item active" style="color:var(--accent-cyan)">Roadmaps</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <p class="section-eyebrow">Career Roadmaps</p>
+        <h1 class="hero-title" style="font-size:clamp(2rem,4vw,3rem)">Your Blockchain <span class="highlight">Career Path</span><br/>Starts Here</h1>
+        <p class="hero-subtitle" style="font-size:1rem">Structured step-by-step roadmaps for the three most in-demand blockchain career paths. Know exactly what to learn, in what order, and with which resources.</p>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block text-center">
+        <img src="images/roadmap-banner.svg" alt="Roadmap" class="img-fluid" style="max-width:440px;border-radius:8px;border:1px solid var(--border-color)"/>
+      </div>
+    </div>
+    <!-- Role selector tabs -->
+    <div class="mt-4">
+      <ul class="nav nav-pills-custom nav-pills" id="roadmapNav">
+        <li class="nav-item">
+          <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#roadmap-dev">
+            💻 Blockchain Developer
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#roadmap-sec">
+            🔐 Security Researcher
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#roadmap-biz">
+            📊 Business Developer
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ROADMAP CONTENT -->
+<div style="padding:4rem 0">
+  <div class="container">
+    <div class="tab-content">
+
+      <!-- ══ BLOCKCHAIN DEVELOPER ROADMAP ══ -->
+      <div class="tab-pane fade show active" id="roadmap-dev">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <!-- Header -->
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div style="font-size:3rem">💻</div>
+              <div>
+                <h2 class="section-title mb-1" style="font-size:1.8rem">Blockchain <span>Developer</span></h2>
+                <p style="color:var(--text-muted);font-size:0.88rem;margin:0">Build smart contracts, DeFi protocols, NFTs, and full-stack dApps</p>
+                <div class="mt-2">
+                  <span class="job-badge badge-dev">Solidity</span>
+                  <span class="job-badge badge-dev">Foundry</span>
+                  <span class="job-badge badge-dev">DeFi</span>
+                  <span class="job-badge badge-dev">Full-Stack</span>
+                  <span class="job-badge badge-dev">6–12 months</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 1 -->
+            <div class="card-blockchain mb-4">
+              <h4 class="card-title mb-3" style="color:var(--accent-cyan)">Phase 1: Foundations (4–6 weeks)</h4>
+              <div class="roadmap-step">
+                <div class="step-number">01</div>
+                <div class="step-body">
+                  <div class="step-title">Blockchain & Ethereum Fundamentals</div>
+                  <div class="step-desc">Understand how blockchain works: distributed ledgers, consensus mechanisms, wallets, transactions, and the EVM. Read ethereum.org/learn cover to cover.</div>
+                </div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number">02</div>
+                <div class="step-body">
+                  <div class="step-title">JavaScript / Python Basics</div>
+                  <div class="step-desc">You need basic programming knowledge. If you're new, learn JavaScript fundamentals first — you'll use it for frontend dApp development later.</div>
+                </div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number">03</div>
+                <div class="step-body">
+                  <div class="step-title">Solidity Basics — CryptoZombies</div>
+                  <div class="step-desc">Start Solidity with CryptoZombies.io — a gamified, browser-based course. Complete all lessons up to Lesson 6. No setup required.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="card-blockchain mb-4">
+              <h4 class="card-title mb-3" style="color:var(--accent-green)">Phase 2: Solidity Mastery (6–10 weeks)</h4>
+              <div class="roadmap-step">
+                <div class="step-number">04</div>
+                <div class="step-body">
+                  <div class="step-title">Cyfrin Updraft — Solidity Fundamentals</div>
+                  <div class="step-desc">Take the full Cyfrin Updraft course. This is the #1 free resource. Covers Solidity, storage, mappings, interfaces, events, and ERC standards.</div>
+                </div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number">05</div>
+                <div class="step-body">
+                  <div class="step-title">Foundry — Smart Contract Testing & Deployment</div>
+                  <div class="step-desc">Learn Foundry (forge, cast, anvil). Write unit tests, fuzz tests, and integration tests. Practice deploying to testnets (Sepolia).</div>
+                </div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number">06</div>
+                <div class="step-body">
+                  <div class="step-title">OpenZeppelin Contracts</div>
+                  <div class="step-desc">Master the OZ contract library. Implement ERC20 tokens, ERC721 NFTs, AccessControl, Ownable, and Proxy upgrade patterns.</div>
+                </div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number">07</div>
+                <div class="step-body">
+                  <div class="step-title">Alchemy University — Full-Stack dApps</div>
+                  <div class="step-desc">Build full-stack dApps using ethers.js, wagmi, and React. Connect frontends to your smart contracts. Deploy real projects.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="card-blockchain mb-4">
+              <h4 class="card-title mb-3" style="color:var(--accent-purple)" style="color:#a78bfa">Phase 3: Advanced & Specialisation (8–12 weeks)</h4>
+              <div class="roadmap-step">
+                <div class="step-number">08</div>
+                <div class="step-body">
+                  <div class="step-title">DeFi Protocols Deep Dive</div>
+                  <div class="step-desc">Study Uniswap V2/V3, Aave, Compound, and Chainlink. Read their codebases, documentation, and technical write-ups. Understand AMMs and lending.</div>
+                </div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number">09</div>
+                <div class="step-body">
+                  <div class="step-title">Build & Ship Real Projects</div>
+                  <div class="step-desc">Build 3–5 projects from scratch: a DEX, an NFT marketplace, a governance DAO, a yield farming protocol. Deploy to mainnet forks or testnets.</div>
+                </div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number">10</div>
+                <div class="step-body">
+                  <div class="step-title">Contribute & Job Search</div>
+                  <div class="step-desc">Contribute to open-source (OZ, Chainlink, Uniswap). Post your projects on GitHub. Apply to Web3 jobs via Wellfound, Web3.career, Crypto.jobs.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resources for this path -->
+            <h4 class="section-title mb-3" style="font-size:1.2rem">Key <span>Resources</span> for This Path</h4>
+            <a href="https://updraft.cyfrin.io" target="_blank" class="resource-link">
+              <span class="res-icon">⭐</span>
+              <span class="res-info"><span class="res-name">Cyfrin Updraft</span><span class="res-desc">Main course — start here after CryptoZombies</span></span>
+              <span class="res-tag">COURSE</span>
+            </a>
+            <a href="https://cryptozombies.io" target="_blank" class="resource-link">
+              <span class="res-icon">🧟</span>
+              <span class="res-info"><span class="res-name">CryptoZombies</span><span class="res-desc">First step for absolute beginners</span></span>
+              <span class="res-tag">BEGINNER</span>
+            </a>
+            <a href="https://university.alchemy.com" target="_blank" class="resource-link">
+              <span class="res-icon">🎓</span>
+              <span class="res-info"><span class="res-name">Alchemy University</span><span class="res-desc">For building full-stack dApps</span></span>
+              <span class="res-tag">COURSE</span>
+            </a>
+            <a href="https://speedrunethereum.com" target="_blank" class="resource-link">
+              <span class="res-icon">🏎️</span>
+              <span class="res-info"><span class="res-name">SpeedRun Ethereum</span><span class="res-desc">Challenge-based project building</span></span>
+              <span class="res-tag">CHALLENGES</span>
+            </a>
+          </div>
+
+          <!-- SIDEBAR -->
+          <div class="col-lg-4">
+            <div class="sidebar mb-4">
+              <div class="sidebar-title">📈 Salary Expectations</div>
+              <div style="padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.05)">
+                <div style="font-size:0.82rem;color:var(--text-muted)">Junior Developer</div>
+                <div class="mono text-cyan">$60k – $100k / yr</div>
+              </div>
+              <div style="padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.05)">
+                <div style="font-size:0.82rem;color:var(--text-muted)">Mid-Level Developer</div>
+                <div class="mono text-cyan">$100k – $160k / yr</div>
+              </div>
+              <div style="padding:0.5rem 0">
+                <div style="font-size:0.82rem;color:var(--text-muted)">Senior / Protocol Dev</div>
+                <div class="mono text-cyan">$160k – $300k+ / yr</div>
+              </div>
+            </div>
+            <div class="sidebar mb-4">
+              <div class="sidebar-title">🛠️ Tech Stack to Learn</div>
+              <a href="https://docs.soliditylang.org" target="_blank" class="sidebar-link">Solidity</a>
+              <a href="https://book.getfoundry.sh" target="_blank" class="sidebar-link">Foundry <span class="badge-new">KEY</span></a>
+              <a href="https://hardhat.org" target="_blank" class="sidebar-link">Hardhat</a>
+              <a href="https://docs.ethers.org" target="_blank" class="sidebar-link">Ethers.js v6</a>
+              <a href="https://wagmi.sh" target="_blank" class="sidebar-link">wagmi / viem</a>
+              <a href="https://nextjs.org" target="_blank" class="sidebar-link">Next.js (frontend)</a>
+              <a href="https://docs.chain.link" target="_blank" class="sidebar-link">Chainlink Oracles</a>
+            </div>
+            <div class="sidebar">
+              <div class="sidebar-title">📋 Timeline Overview</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.3rem 0">📅 Months 1–2: Foundations + Solidity basics</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.3rem 0">📅 Months 3–5: Foundry + OZ + DeFi</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.3rem 0">📅 Months 6–8: Projects + full-stack</div>
+              <div style="font-size:0.82rem;color:var(--accent-green);padding:0.3rem 0">🎯 Month 9+: Apply for jobs!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══ SECURITY RESEARCHER ROADMAP ══ -->
+      <div class="tab-pane fade" id="roadmap-sec">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div style="font-size:3rem">🔐</div>
+              <div>
+                <h2 class="section-title mb-1" style="font-size:1.8rem">Security <span style="color:var(--accent-orange)">Researcher</span></h2>
+                <p style="color:var(--text-muted);font-size:0.88rem;margin:0">Audit smart contracts, find vulnerabilities, earn bug bounties</p>
+                <div class="mt-2">
+                  <span class="job-badge badge-sec">Auditing</span>
+                  <span class="job-badge badge-sec">Fuzzing</span>
+                  <span class="job-badge badge-sec">CTF</span>
+                  <span class="job-badge badge-sec">DeFi Exploits</span>
+                  <span class="job-badge badge-sec">12–18 months</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-orange)">
+              <h4 class="card-title mb-3" style="color:var(--accent-orange)">Phase 1: Developer Foundation (3–4 months)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">01</div>
+                <div class="step-body"><div class="step-title">Complete Blockchain Developer Phase 1 & 2</div><div class="step-desc">Security researchers MUST be strong developers first. Complete the full developer roadmap phases 1 and 2 before specialising.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">02</div>
+                <div class="step-body"><div class="step-title">EVM Deep Dive</div><div class="step-desc">Understand the EVM at the bytecode level. Study opcodes, storage layout, memory, calldata, the ABI, and assembly (Yul). Read the Ethereum Yellow Paper.</div></div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-orange)">
+              <h4 class="card-title mb-3" style="color:var(--accent-orange)">Phase 2: Security Specialisation (3–6 months)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">03</div>
+                <div class="step-body"><div class="step-title">Cyfrin Updraft — Security & Auditing Course</div><div class="step-desc">The most comprehensive free smart contract security course. Covers reentrancy, access control, oracle manipulation, flash loans, and full audit methodology.</div></div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">04</div>
+                <div class="step-body"><div class="step-title">Common Vulnerability Patterns</div><div class="step-desc">Study: reentrancy, integer over/underflow, tx.origin, front-running, oracle manipulation, flash loan attacks, storage collisions, and signature replay.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">05</div>
+                <div class="step-body"><div class="step-title">Ethernaut & Damn Vulnerable DeFi</div><div class="step-desc">Solve all Ethernaut challenges (OpenZeppelin). Then tackle Damn Vulnerable DeFi — DeFi-specific attack vectors including flash loans and governance exploits.</div></div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-orange)">
+              <h4 class="card-title mb-3" style="color:var(--accent-orange)">Phase 3: Professional Practice (6–12 months)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">06</div>
+                <div class="step-body"><div class="step-title">Advanced Fuzzing & Formal Verification</div><div class="step-desc">Learn Foundry fuzzing, Echidna, Medusa, and Slither (static analysis). Advanced tools find bugs that manual review misses. Essential for professional auditors.</div></div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">07</div>
+                <div class="step-body"><div class="step-title">Competitive Auditing — Code4rena & Sherlock</div><div class="step-desc">Participate in public audit contests on Code4rena and Sherlock. Find real bugs in real protocols. Build your on-chain reputation and earnings history.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-orange);color:var(--accent-orange)">08</div>
+                <div class="step-body"><div class="step-title">Bug Bounties & Private Audits</div><div class="res-desc">Submit to Immunefi bug bounties. Apply to audit firms (Cyfrin, Trail of Bits, Spearbit) or go independent. Write public audit reports to build credibility.</div></div>
+              </div>
+            </div>
+
+            <h4 class="section-title mb-3" style="font-size:1.2rem">Key <span>Resources</span> for This Path</h4>
+            <a href="https://updraft.cyfrin.io" target="_blank" class="resource-link"><span class="res-icon">⭐</span><span class="res-info"><span class="res-name">Cyfrin Updraft Security Course</span><span class="res-desc">The definitive free security auditing course</span></span><span class="res-tag">ESSENTIAL</span></a>
+            <a href="https://ethernaut.openzeppelin.com" target="_blank" class="resource-link"><span class="res-icon">🏴‍☠️</span><span class="res-info"><span class="res-name">Ethernaut CTF</span><span class="res-desc">Solve 30+ smart contract exploit challenges</span></span><span class="res-tag">CTF</span></a>
+            <a href="https://www.damnvulnerabledefi.xyz" target="_blank" class="resource-link"><span class="res-icon">💀</span><span class="res-info"><span class="res-name">Damn Vulnerable DeFi</span><span class="res-desc">DeFi-specific flash loan and exploit challenges</span></span><span class="res-tag">CTF</span></a>
+            <a href="https://code4rena.com" target="_blank" class="resource-link"><span class="res-icon">⚔️</span><span class="res-info"><span class="res-name">Code4rena</span><span class="res-desc">Competitive audits — earn while you learn</span></span><span class="res-tag">AUDIT</span></a>
+            <a href="https://immunefi.com" target="_blank" class="resource-link"><span class="res-icon">🛡️</span><span class="res-info"><span class="res-name">Immunefi Bug Bounties</span><span class="res-desc">Up to millions for critical smart contract bugs</span></span><span class="res-tag">BOUNTY</span></a>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="sidebar mb-4">
+              <div class="sidebar-title" style="color:var(--accent-orange)">💰 Earning Potential</div>
+              <div style="padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.05)"><div style="font-size:0.82rem;color:var(--text-muted)">Junior Auditor</div><div class="mono" style="color:var(--accent-orange)">$80k – $130k / yr</div></div>
+              <div style="padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.05)"><div style="font-size:0.82rem;color:var(--text-muted)">Senior Auditor</div><div class="mono" style="color:var(--accent-orange)">$200k – $400k / yr</div></div>
+              <div style="padding:0.5rem 0"><div style="font-size:0.82rem;color:var(--text-muted)">Top Bug Bounty</div><div class="mono" style="color:var(--accent-orange)">$1M+ per finding</div></div>
+            </div>
+            <div class="sidebar mb-4">
+              <div class="sidebar-title">🔧 Tools to Master</div>
+              <a href="https://book.getfoundry.sh" target="_blank" class="sidebar-link">Foundry Fuzzing <span class="badge-new">KEY</span></a>
+              <a href="https://github.com/crytic/slither" target="_blank" class="sidebar-link">Slither (Static Analysis)</a>
+              <a href="https://github.com/crytic/echidna" target="_blank" class="sidebar-link">Echidna Fuzzer</a>
+              <a href="https://github.com/Consensys/mythril" target="_blank" class="sidebar-link">Mythril</a>
+              <a href="https://solodit.xyz" target="_blank" class="sidebar-link">Solodit (Findings DB)</a>
+            </div>
+            <div class="sidebar">
+              <div class="sidebar-title">⚠️ Must Know Vulnerabilities</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Reentrancy (CEI Pattern)</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Integer Overflow / Underflow</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Price Oracle Manipulation</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Flash Loan Attacks</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Access Control Issues</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Signature Replay Attacks</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);padding:0.25rem 0">• Front-Running / MEV</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══ BUSINESS DEVELOPER ROADMAP ══ -->
+      <div class="tab-pane fade" id="roadmap-biz">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div style="font-size:3rem">📊</div>
+              <div>
+                <h2 class="section-title mb-1" style="font-size:1.8rem">Business <span style="color:var(--accent-green)">Developer</span></h2>
+                <p style="color:var(--text-muted);font-size:0.88rem;margin:0">Drive growth, partnerships, community, and tokenomics — no coding required</p>
+                <div class="mt-2">
+                  <span class="job-badge badge-biz">Tokenomics</span>
+                  <span class="job-badge badge-biz">DAO</span>
+                  <span class="job-badge badge-biz">DeFi</span>
+                  <span class="job-badge badge-biz">Community</span>
+                  <span class="job-badge badge-biz">3–6 months</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-green)">
+              <h4 class="card-title mb-3" style="color:var(--accent-green)">Phase 1: Fundamentals (4–6 weeks)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">01</div>
+                <div class="step-body"><div class="step-title">Blockchain Fundamentals (Non-Technical)</div><div class="step-desc">Understand blockchain concepts without coding: consensus, wallets, transactions, Layer 1 vs Layer 2, bridges, and the DeFi ecosystem. Use Finematics YouTube and WhiteboardCrypto.</div></div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">02</div>
+                <div class="step-body"><div class="step-title">DeFi Ecosystem Deep Dive</div><div class="step-desc">Study every major DeFi category: DEXs (Uniswap), lending (Aave), stablecoins (MakerDAO), derivatives, yield farming, and liquidity mining. Use DeFi Llama for data.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">03</div>
+                <div class="step-body"><div class="step-title">NFTs, DAOs & Web3 Business Models</div><div class="step-desc">Understand NFT utility, DAO governance structures, token-gated communities, and Web3 GTM strategies. Study successful projects like Uniswap DAO, Nouns, and ENS.</div></div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-green)">
+              <h4 class="card-title mb-3" style="color:var(--accent-green)">Phase 2: Core Skills (2–3 months)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">04</div>
+                <div class="step-body"><div class="step-title">Tokenomics & Token Design</div><div class="step-desc">Learn token supply mechanics, vesting schedules, emission curves, governance models, and incentive alignment. Study Tokenomics Academy and research papers from top protocols.</div></div>
+              </div>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">05</div>
+                <div class="step-body"><div class="step-title">On-Chain Analytics</div><div class="step-desc">Become proficient with Dune Analytics (SQL queries), DeFi Llama, Nansen, and Etherscan. Data-driven decision making is essential in Web3 BD roles.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">06</div>
+                <div class="step-body"><div class="step-title">Community Building & Discord</div><div class="step-desc">Learn Web3 community management, Discord server architecture, governance proposal writing, Snapshot voting, and managing incentivised communities.</div></div>
+              </div>
+            </div>
+
+            <div class="card-blockchain mb-4" style="border-color:var(--accent-green)">
+              <h4 class="card-title mb-3" style="color:var(--accent-green)">Phase 3: Career Entry (Ongoing)</h4>
+              <div class="roadmap-step">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">07</div>
+                <div class="step-body"><div class="step-title">Participate in DAOs</div><div class="step-desc">Join Uniswap DAO, Aave governance, ENS DAO, and others. Contribute forum posts, vote on proposals, and build your on-chain governance track record.</div></div>
+              </div>
+              <div class="roadmap-step" style="margin-bottom:0">
+                <div class="step-number" style="border-color:var(--accent-green);color:var(--accent-green)">08</div>
+                <div class="step-body"><div class="step-title">Build Your Web3 Network & Apply</div><div class="step-desc">Network on Twitter/X, attend ETHGlobal hackathons (as a non-developer), and apply for BD, marketing, community, or ecosystem development roles at protocols.</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="sidebar mb-4">
+              <div class="sidebar-title" style="color:var(--accent-green)">💼 Job Titles</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• Business Development Manager</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• Ecosystem Growth Lead</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• Community Manager</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• DAO Operations Manager</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• Tokenomics Analyst</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);padding:0.3rem 0">• Partnerships Lead</div>
+            </div>
+            <div class="sidebar mb-4">
+              <div class="sidebar-title">📚 Non-Technical Resources</div>
+              <a href="https://www.youtube.com/@finematics" target="_blank" class="sidebar-link">Finematics (DeFi concepts)</a>
+              <a href="https://www.youtube.com/@WhiteboardCrypto" target="_blank" class="sidebar-link">Whiteboard Crypto</a>
+              <a href="https://banklesshq.com" target="_blank" class="sidebar-link">Bankless Media</a>
+              <a href="https://defillama.com" target="_blank" class="sidebar-link">DeFi Llama (Analytics)</a>
+              <a href="https://dune.com" target="_blank" class="sidebar-link">Dune Analytics</a>
+              <a href="https://snapshot.org" target="_blank" class="sidebar-link">Snapshot Governance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /tab-content -->
+  </div>
+</div>
+
+<!-- CTA -->
+<section style="padding:3rem 0;background:var(--bg-secondary);border-top:1px solid var(--border-color)">
+  <div class="container text-center">
+    <p class="section-eyebrow">Ready?</p>
+    <h2 class="section-title mb-3">Browse All <span>Free Resources</span></h2>
+    <p style="color:var(--text-muted);max-width:480px;margin:0 auto 2rem;font-size:0.92rem">Everything you need to follow these roadmaps is free. Explore our curated resource library.</p>
+    <a href="resources.html" class="btn-primary-glow me-3">Explore Resources</a>
+    <a href="contact.html" class="btn-outline-glow">Get Guidance</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4"><div class="footer-brand">⬡ ChainLearn</div><p class="footer-desc">Your one-stop platform for blockchain education. Free forever.</p></div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Pages</div>
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="resources.html" class="footer-link">Resources</a>
+        <a href="roadmaps.html" class="footer-link">Roadmaps</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Top Resources</div>
+        <a href="https://updraft.cyfrin.io" target="_blank" class="footer-link">Cyfrin Updraft</a>
+        <a href="https://university.alchemy.com" target="_blank" class="footer-link">Alchemy University</a>
+        <a href="https://cryptozombies.io" target="_blank" class="footer-link">CryptoZombies</a>
+        <a href="https://ethereum.org/en/learn/" target="_blank" class="footer-link">Ethereum.org</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Community</div>
+        <a href="https://github.com" target="_blank" class="footer-link"><i class="bi bi-github me-2"></i>GitHub</a>
+        <a href="https://youtube.com" target="_blank" class="footer-link"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        <a href="https://discord.com" target="_blank" class="footer-link"><i class="bi bi-discord me-2"></i>Discord</a>
+        <a href="https://twitter.com" target="_blank" class="footer-link"><i class="bi bi-twitter-x me-2"></i>Twitter / X</a>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+      <span>© 2025 ChainLearn. Built for the community, by the community.</span>
+      <span class="mono" style="color:var(--accent-cyan);font-size:0.75rem">// gm & WAGMI 🚀</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CHATBOT -->
+<div id="chatbot-container">
+  <div id="chat-box">
+    <div id="chat-header"><span class="bot-dot"></span>ChainBot — Learning Assistant</div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Ask about roadmaps…"/>
+      <button id="chat-send"><i class="bi bi-send-fill"></i></button>
+    </div>
+  </div>
+  <button id="chat-toggle-btn" title="Chat with ChainBot"><i class="bi bi-robot"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

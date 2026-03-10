@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — ChainLearn</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>ChainLearn</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            style="color:var(--accent-cyan)"><i class="bi bi-grid-3x3-gap-fill fs-4"></i></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="roadmaps.html">Roadmaps</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn-primary-glow" href="resources.html" style="font-size:0.85rem;padding:0.55rem 1.4rem;">Start Learning</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb" style="--bs-breadcrumb-divider:'›';font-size:0.82rem">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--text-muted);text-decoration:none">Home</a></li>
+        <li class="breadcrumb-item active" style="color:var(--accent-cyan)">Contact</li>
+      </ol>
+    </nav>
+    <div class="row">
+      <div class="col-lg-6">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h1 class="hero-title" style="font-size:clamp(2rem,4vw,3rem)">We're Here to<br/><span class="highlight">Help You Learn</span></h1>
+        <p class="hero-subtitle" style="font-size:1rem">Have a question about learning paths? Want to suggest a resource? Interested in partnering? Send us a message.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT CONTENT -->
+<section class="form-section" style="padding:5rem 0">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- FORM -->
+      <div class="col-lg-7">
+        <div class="form-wrapper">
+          <h2 class="section-title mb-1" style="font-size:1.6rem">Send a <span>Message</span></h2>
+          <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:2rem">We typically respond within 24–48 hours. All fields are required.</p>
+
+          <!-- Success message (hidden by default) -->
+          <div id="formSuccess" class="mb-4 p-3" style="display:none;background:rgba(0,255,136,0.1);border:1px solid var(--accent-green);border-radius:6px;color:var(--accent-green)">
+            <i class="bi bi-check-circle-fill me-2"></i>
+            <strong>Message sent successfully!</strong> We'll get back to you within 24 hours.
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <!-- Name -->
+              <div class="col-md-6">
+                <label class="form-label-custom" for="name">Full Name</label>
+                <input type="text" class="form-control form-control-dark" id="name" name="name"
+                       placeholder="Satoshi Nakamoto" required/>
+                <div id="nameError" class="invalid-feedback" style="color:#ff6b6b;font-size:0.78rem;margin-top:0.3rem;display:block"></div>
+              </div>
+              <!-- Email -->
+              <div class="col-md-6">
+                <label class="form-label-custom" for="email">Email Address</label>
+                <input type="email" class="form-control form-control-dark" id="email" name="email"
+                       placeholder="your@email.com" required/>
+                <div id="emailError" class="invalid-feedback" style="color:#ff6b6b;font-size:0.78rem;margin-top:0.3rem;display:block"></div>
+              </div>
+              <!-- Subject -->
+              <div class="col-12">
+                <label class="form-label-custom" for="subject">Subject</label>
+                <select class="form-control form-control-dark" id="subject" name="subject" required>
+                  <option value="" disabled selected style="background:#0d1f38">Select a topic…</option>
+                  <option value="learning-path" style="background:#0d1f38">Learning Path Guidance</option>
+                  <option value="resource-suggestion" style="background:#0d1f38">Resource Suggestion</option>
+                  <option value="partnership" style="background:#0d1f38">Partnership / Collaboration</option>
+                  <option value="feedback" style="background:#0d1f38">Feedback / Bug Report</option>
+                  <option value="other" style="background:#0d1f38">Other</option>
+                </select>
+                <div id="subjectError" class="invalid-feedback" style="color:#ff6b6b;font-size:0.78rem;margin-top:0.3rem;display:block"></div>
+              </div>
+              <!-- Message -->
+              <div class="col-12">
+                <label class="form-label-custom" for="message">Your Message</label>
+                <textarea class="form-control form-control-dark" id="message" name="message"
+                          rows="6" placeholder="Tell us more about your question or request…" required></textarea>
+                <div id="messageError" class="invalid-feedback" style="color:#ff6b6b;font-size:0.78rem;margin-top:0.3rem;display:block"></div>
+              </div>
+              <!-- Newsletter -->
+              <div class="col-12">
+                <div class="d-flex align-items-center gap-3">
+                  <input type="checkbox" id="newsletter" class="form-check-input"
+                         style="width:18px;height:18px;background:rgba(255,255,255,0.05);border-color:var(--border-color);cursor:pointer"/>
+                  <label for="newsletter" style="color:var(--text-muted);font-size:0.85rem;cursor:pointer">
+                    Subscribe to ChainLearn updates — new resources, roadmap updates, and community news.
+                  </label>
+                </div>
+              </div>
+              <!-- Submit -->
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn-primary-glow" style="width:100%;padding:1rem;font-size:1rem">
+                  <i class="bi bi-send-fill me-2"></i>Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- CONTACT INFO & SIDEBAR -->
+      <div class="col-lg-5">
+
+        <!-- Contact Info Cards -->
+        <div class="card-blockchain mb-4">
+          <div class="d-flex gap-3 align-items-start">
+            <span style="font-size:1.8rem">🤖</span>
+            <div>
+              <h4 class="card-title">Instant Help — ChainBot</h4>
+              <p class="card-text mb-2">For quick questions about learning paths or resources, try our AI chatbot. Available 24/7 — just click the robot icon in the bottom right!</p>
+              <button onclick="document.getElementById('chat-toggle-btn').click()" class="btn-outline-glow d-inline-block" style="font-size:0.8rem;padding:0.45rem 1rem;cursor:pointer">
+                Open ChainBot →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-blockchain mb-4">
+          <div class="d-flex gap-3 align-items-start">
+            <span style="font-size:1.8rem">⚡</span>
+            <div>
+              <h4 class="card-title">Response Time</h4>
+              <p class="card-text">We aim to respond to all messages within <strong style="color:var(--accent-cyan)">24–48 hours</strong>. For urgent learning guidance, use ChainBot first.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-blockchain mb-4">
+          <div class="d-flex gap-3 align-items-start">
+            <span style="font-size:1.8rem">🤝</span>
+            <div>
+              <h4 class="card-title">Partnerships</h4>
+              <p class="card-text mb-1">Want to list your resource or collaborate? We partner with blockchain education platforms, protocol teams, and content creators.</p>
+              <p class="card-text" style="color:var(--accent-green);font-family:'Share Tech Mono',monospace;font-size:0.82rem">partnerships@chainlearn.io</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="sidebar">
+          <div class="sidebar-title"><i class="bi bi-people-fill me-2"></i>Join the Community</div>
+          <a href="https://discord.com" target="_blank" class="resource-link" style="padding:0.7rem 0.9rem">
+            <span class="res-icon">💬</span>
+            <span class="res-info"><span class="res-name" style="font-size:0.9rem">Discord Server</span><span class="res-desc">Get help, share progress, and connect with other learners</span></span>
+          </a>
+          <a href="https://twitter.com" target="_blank" class="resource-link" style="padding:0.7rem 0.9rem">
+            <span class="res-icon">🐦</span>
+            <span class="res-info"><span class="res-name" style="font-size:0.9rem">Twitter / X</span><span class="res-desc">Daily blockchain learning tips and resource drops</span></span>
+          </a>
+          <a href="https://github.com" target="_blank" class="resource-link" style="padding:0.7rem 0.9rem">
+            <span class="res-icon">💻</span>
+            <span class="res-info"><span class="res-name" style="font-size:0.9rem">GitHub</span><span class="res-desc">Open-source contributions and project showcases</span></span>
+          </a>
+          <a href="https://youtube.com" target="_blank" class="resource-link" style="padding:0.7rem 0.9rem;margin-bottom:0">
+            <span class="res-icon">📺</span>
+            <span class="res-info"><span class="res-name" style="font-size:0.9rem">YouTube Channel</span><span class="res-desc">Curated playlists for each career path</span></span>
+          </a>
+        </div>
+
+        <!-- FAQ Mini -->
+        <div class="card-blockchain mt-4">
+          <h4 class="card-title mb-3">Quick FAQ</h4>
+          <div class="mb-3">
+            <div style="font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.9rem;color:var(--accent-cyan);margin-bottom:0.3rem">Is ChainLearn really free?</div>
+            <div class="card-text">Yes, 100%. We only link to free resources. No courses, no subscriptions.</div>
+          </div>
+          <div class="mb-3">
+            <div style="font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.9rem;color:var(--accent-cyan);margin-bottom:0.3rem">Do I need coding experience?</div>
+            <div class="card-text">For dev/security paths, basic programming helps. Business Developer path requires no coding at all.</div>
+          </div>
+          <div>
+            <div style="font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.9rem;color:var(--accent-cyan);margin-bottom:0.3rem">Which path should I start?</div>
+            <div class="card-text">Chat with ChainBot and describe your background — it'll guide you to the right roadmap instantly.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4"><div class="footer-brand">⬡ ChainLearn</div><p class="footer-desc">Your one-stop platform for blockchain education. Free forever.</p></div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Pages</div>
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="resources.html" class="footer-link">Resources</a>
+        <a href="roadmaps.html" class="footer-link">Roadmaps</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Top Resources</div>
+        <a href="https://updraft.cyfrin.io" target="_blank" class="footer-link">Cyfrin Updraft</a>
+        <a href="https://university.alchemy.com" target="_blank" class="footer-link">Alchemy University</a>
+        <a href="https://cryptozombies.io" target="_blank" class="footer-link">CryptoZombies</a>
+        <a href="https://ethereum.org/en/learn/" target="_blank" class="footer-link">Ethereum.org</a>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-heading">Community</div>
+        <a href="https://github.com" target="_blank" class="footer-link"><i class="bi bi-github me-2"></i>GitHub</a>
+        <a href="https://youtube.com" target="_blank" class="footer-link"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        <a href="https://discord.com" target="_blank" class="footer-link"><i class="bi bi-discord me-2"></i>Discord</a>
+        <a href="https://twitter.com" target="_blank" class="footer-link"><i class="bi bi-twitter-x me-2"></i>Twitter / X</a>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+      <span>© 2025 ChainLearn. Built for the community, by the community.</span>
+      <span class="mono" style="color:var(--accent-cyan);font-size:0.75rem">// gm & WAGMI 🚀</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CHATBOT -->
+<div id="chatbot-container">
+  <div id="chat-box">
+    <div id="chat-header"><span class="bot-dot"></span>ChainBot — Learning Assistant</div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Ask anything…"/>
+      <button id="chat-send"><i class="bi bi-send-fill"></i></button>
+    </div>
+  </div>
+  <button id="chat-toggle-btn" title="Chat with ChainBot"><i class="bi bi-robot"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

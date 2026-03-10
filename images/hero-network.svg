@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="600" height="500" fill="none"/>
+  <!-- Central glow -->
+  <circle cx="300" cy="250" r="180" fill="url(#glow1)"/>
+  <!-- Blockchain nodes -->
+  <g stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.6">
+    <!-- Lines connecting nodes -->
+    <line x1="300" y1="250" x2="150" y2="150" stroke-dasharray="4,4"/>
+    <line x1="300" y1="250" x2="450" y2="150" stroke-dasharray="4,4"/>
+    <line x1="300" y1="250" x2="150" y2="350" stroke-dasharray="4,4"/>
+    <line x1="300" y1="250" x2="450" y2="350" stroke-dasharray="4,4"/>
+    <line x1="300" y1="250" x2="300" y2="80" stroke-dasharray="4,4"/>
+    <line x1="300" y1="250" x2="300" y2="420" stroke-dasharray="4,4"/>
+    <line x1="150" y1="150" x2="450" y2="150" stroke-dasharray="2,6"/>
+    <line x1="150" y1="350" x2="450" y2="350" stroke-dasharray="2,6"/>
+    <line x1="150" y1="150" x2="150" y2="350" stroke-dasharray="2,6"/>
+    <line x1="450" y1="150" x2="450" y2="350" stroke-dasharray="2,6"/>
+  </g>
+  <!-- Center block -->
+  <rect x="260" y="210" width="80" height="80" rx="6" fill="#0d1f38" stroke="#00d4ff" stroke-width="2"/>
+  <text x="300" y="258" text-anchor="middle" fill="#00d4ff" font-family="monospace" font-size="12">BLOCK</text>
+  <text x="300" y="272" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="9">#0xA3F2</text>
+  <!-- Satellite nodes -->
+  <rect x="115" y="120" width="70" height="60" rx="4" fill="#0d1f38" stroke="#00ff88" stroke-width="1.5"/>
+  <text x="150" y="148" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="10">Node</text>
+  <text x="150" y="162" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">#1A</text>
+  <rect x="415" y="120" width="70" height="60" rx="4" fill="#0d1f38" stroke="#00ff88" stroke-width="1.5"/>
+  <text x="450" y="148" text-anchor="middle" fill="#00ff88" font-family="monospace" font-size="10">Node</text>
+  <text x="450" y="162" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">#2B</text>
+  <rect x="115" y="320" width="70" height="60" rx="4" fill="#0d1f38" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="150" y="348" text-anchor="middle" fill="#7c3aed" font-family="monospace" font-size="10">Node</text>
+  <text x="150" y="362" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">#3C</text>
+  <rect x="415" y="320" width="70" height="60" rx="4" fill="#0d1f38" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="450" y="348" text-anchor="middle" fill="#7c3aed" font-family="monospace" font-size="10">Node</text>
+  <text x="450" y="362" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">#4D</text>
+  <!-- Top/Bottom nodes -->
+  <rect x="265" y="55" width="70" height="50" rx="4" fill="#0d1f38" stroke="#ff6b35" stroke-width="1.5"/>
+  <text x="300" y="78" text-anchor="middle" fill="#ff6b35" font-family="monospace" font-size="10">Hash</text>
+  <text x="300" y="92" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">0xFF</text>
+  <rect x="265" y="395" width="70" height="50" rx="4" fill="#0d1f38" stroke="#ff6b35" stroke-width="1.5"/>
+  <text x="300" y="418" text-anchor="middle" fill="#ff6b35" font-family="monospace" font-size="10">Hash</text>
+  <text x="300" y="432" text-anchor="middle" fill="#7a9bb5" font-family="monospace" font-size="8">0xB2</text>
+  <!-- Data packets moving on lines -->
+  <circle cx="225" cy="200" r="4" fill="#00d4ff" opacity="0.8"/>
+  <circle cx="375" cy="200" r="4" fill="#00d4ff" opacity="0.8"/>
+  <circle cx="225" cy="300" r="4" fill="#00ff88" opacity="0.8"/>
+  <circle cx="375" cy="300" r="4" fill="#00ff88" opacity="0.8"/>
+</svg>
